@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+  </head>
+
+  <body>
+    <!-- Header Section -->
+    <header>
+      <h1>My Portfolio</h1>
+      <nav>
+        <ul>
+          <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#portfolio">ผลงาน</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+      <!-- About Section -->
+      <section id="about">
+        <h2>About Me</h2>
+        <img src="myphoto.jpg" alt="รูปภาพของฉัน" width="200" />
+        <p>
+          สวัสดี! ฉันเป็นนักพัฒนาเว็บที่สนใจงานด้าน Front-end, UI/UX
+          และการสร้างเว็บไซต์ให้ใช้งานง่ายและสวยงาม
+        </p>
+      </section>
+
+      <!-- Portfolio Section -->
+      <section id="portfolio">
+        <h2>My Projects</h2>
+
+        <figure>
+          <img src="project1.jpg" alt="Project 1" width="300" />
+          <figcaption>Project 1 — เว็บไซต์ร้านกาแฟ</figcaption>
+        </figure>
+
+        <figure>
+          <img src="project2.jpg" alt="Project 2" width="300" />
+          <figcaption>Project 2 — ระบบจองคิวออนไลน์</figcaption>
+        </figure>
+
+        <figure>
+          <img src="project3.jpg" alt="Project 3" width="300" />
+          <figcaption>Project 3 — Landing Page โปรโมตสินค้า</figcaption>
+        </figure>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form action="/send-message" method="POST">
+          <label for="fullname">ชื่อ-นามสกุล:</label><br />
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            required
+          /><br /><br />
+
+          <label for="email">อีเมล:</label><br />
+          <input type="email" id="email" name="email" required /><br /><br />
+
+          <label for="message">ข้อความ:</label><br />
+          <textarea id="message" name="message" rows="5" required></textarea
+          ><br /><br />
+
+          <button type="submit">ส่งข้อความ</button>
+          <button type="reset">ล้างข้อมูล</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 My Portfolio. All rights reserved.</p>
+      <nav>
+        <ul>
+          <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#portfolio">ผลงาน</a></li>
+          <li><a href="#contact">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
