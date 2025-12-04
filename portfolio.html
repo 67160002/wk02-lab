@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
+    <meta name="description" content="พอร์ตโฟลิโอของนางสาวชาลิสา ศรีหงษ์ นิสิตมหาวิทยาลัยบูรพา คณะวิทยาการสารสนเทศ" />
+    <meta name="keywords" content="Portfolio, พอร์ตโฟลิโอ, แฟ้มสะสมผลงาน, resume, เรซูเม่, มหาวิทยาลัยบูรพา, พัฒนาเว็บ" />
   </head>
 
   <body>
@@ -13,6 +15,7 @@
       <nav>
         <ul>
           <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#skills">ทักษะ</a></li>
           <li><a href="#portfolio">ผลงาน</a></li>
           <li><a href="#contact">ติดต่อ</a></li>
         </ul>
@@ -23,53 +26,67 @@
     <main>
       <!-- About Section -->
       <section id="about">
-        <h2>About Me</h2>
-        <img src="myphoto.jpg" alt="รูปภาพของฉัน" width="200" />
+        <h2>เกี่ยวกับฉัน</h2>
+        <img src="obdam.jpg" alt="รูปภาพของฉัน" width="200" />
         <p>
-          สวัสดี! ฉันเป็นนักพัฒนาเว็บที่สนใจงานด้าน Front-end, UI/UX
-          และการสร้างเว็บไซต์ให้ใช้งานง่ายและสวยงาม
+          สวัสดีจ้า ผ่านเข้ามาแล้วอย่าเพิ่งออกจากเว็บนี้นี่คือคำสั่ง เว็บนี้จะเป็นข้อมูลเกี่ยวกับตัวฉัน
+          ทางเรากำลังเร่งพัฒนาทักษะในการเขียนเว็บอยู่และนี่เป็นเว็บพอร์ตโฟลิโอแรกที่ฉันสร้างขึ้นมา
         </p>
+      </section>
+
+      <!-- Skills Section -->
+      <section id="skills">
+        <h2>ทักษะ</h2>
+      </section>
+      <table
+          border="1"
+          style="border-collapse: collapse; width: 50%; text-align: left"
+        >
+        <tr>
+            <th>ทักษะ</th>
+            <th>ระดับความชำนาญ</th>
+          </tr>
+          <tr>
+            <td>HTML</td>
+            <td>ปานกลาง</td>
+          </tr>
+          <tr>
+            <td>CSS</td>
+            <td>ปานกลาง</td>
+          </tr>
+          <tr>
+            <td>JavaScript</td>
+            <td>พื้นฐาน</td>
+          </tr>
+        </table>
       </section>
 
       <!-- Portfolio Section -->
       <section id="portfolio">
-        <h2>My Projects</h2>
-
+        <h2>ผลงาน</h2>
         <figure>
-          <img src="project1.jpg" alt="Project 1" width="300" />
-          <figcaption>Project 1 — เว็บไซต์ร้านกาแฟ</figcaption>
+          <img src="amazon.jpg" alt="Project 1" width="300" />
+          <figcaption>Project 1 — เว็บไซต์ขายของออนไลน์</figcaption>
         </figure>
 
         <figure>
-          <img src="project2.jpg" alt="Project 2" width="300" />
-          <figcaption>Project 2 — ระบบจองคิวออนไลน์</figcaption>
-        </figure>
-
-        <figure>
-          <img src="project3.jpg" alt="Project 3" width="300" />
-          <figcaption>Project 3 — Landing Page โปรโมตสินค้า</figcaption>
+          <img src="lego.jpg" alt="Project 2" width="300" />
+          <figcaption>Project 2 — เว็บไซต์ขายของเล่น</figcaption>
         </figure>
       </section>
-
       <!-- Contact Section -->
       <section id="contact">
-        <h2>Contact Me</h2>
+        <h2>ช่องทางการติดต่อ</h2>
 
         <form action="/send-message" method="POST">
           <label for="fullname">ชื่อ-นามสกุล:</label><br />
-          <input
-            type="text"
-            id="fullname"
-            name="fullname"
-            required
-          /><br /><br />
+          <input type="text" id="fullname" name="fullname" required /><br /><br />
 
           <label for="email">อีเมล:</label><br />
           <input type="email" id="email" name="email" required /><br /><br />
 
           <label for="message">ข้อความ:</label><br />
-          <textarea id="message" name="message" rows="5" required></textarea
-          ><br /><br />
+          <textarea id="message" name="message" rows="5" required></textarea ><br /><br />
 
           <button type="submit">ส่งข้อความ</button>
           <button type="reset">ล้างข้อมูล</button>
@@ -83,6 +100,7 @@
       <nav>
         <ul>
           <li><a href="#about">เกี่ยวกับฉัน</a></li>
+          <li><a href="#skills">ทักษะ</a></li>
           <li><a href="#portfolio">ผลงาน</a></li>
           <li><a href="#contact">ติดต่อ</a></li>
         </ul>
